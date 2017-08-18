@@ -18,6 +18,7 @@ then you can use console.log to run a command like
 console.log (3.5 28) which would then yield an out of 31.5 etc
 
 **Math Operators II**
+
 Now let's generate a space fact while we learn a brand new operator called – drum roll please – the modulus.
 
 The idea behind the modulus is to show you the remainder after you divide a number.
