@@ -1,8 +1,8 @@
 **Basics:**
 
-String: Any grouping of words or numbers surrounded by single quotes: ' ... ' or double quotes " ... ".
-Number: Any number, including numbers with decimals, without quotes: 4, 8, 1516, 23.42.
-Boolean: This is always one of two words. Either true or false, with no quotations.
+String: Any grouping of words or numbers surrounded by single quotes: ' ... ' or double quotes " ... ". 
+Number: Any number, including numbers with decimals, without quotes: 4, 8, 1516, 23.42. 
+Boolean: This is always one of two words. Either true or false, with no quotations. 
 
 console.log () -> this is how you can speak through JavaScript via console
 
